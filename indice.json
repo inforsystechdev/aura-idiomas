@@ -1,0 +1,181 @@
+{
+ "formato": 1,
+ "licenca": "MPL-2.0",
+ "idiomas": [
+  {
+   "codigo": "de",
+   "nome": "Alemão",
+   "versao": "1.0",
+   "baixar": 13405883,
+   "instalado": 17925106,
+   "arquivos": [
+    {
+     "arquivo": "pacotes/de/modelo.bin.gz",
+     "baixar": 12995727,
+     "instalado": 17140837,
+     "sha256": "c91d65037a2d8f3fc6e7dd7fb5f4ea1c6ed6bbe24e067663f1a95c108a9fec59",
+     "sha256_instalado": "1980225d00dc5645491777accff5b3c9d20b92eff67a25135f1cf8fe2ed8fb8f",
+     "origem": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/translations-models/8e3df11a-c2fc-422a-bc2d-ae234dab44c9.bin"
+    },
+    {
+     "arquivo": "pacotes/de/vocabulario.spm.gz",
+     "baixar": 410156,
+     "instalado": 784269,
+     "sha256": "32fcd8f4626ccf6383f4af8edcc04a33b76036b34c36da1e63b0c68bf143d0cd",
+     "sha256_instalado": "417668f2ed297970febafb5b079a9d5ebc4ed0b3550ac8386d67a90473a09bd7",
+     "origem": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/translations-models/9fb51529-8473-4138-a9e0-0a588ab574f0.spm"
+    }
+   ]
+  },
+  {
+   "codigo": "fr",
+   "nome": "Francês",
+   "versao": "1.0",
+   "baixar": 13060921,
+   "instalado": 17972343,
+   "arquivos": [
+    {
+     "arquivo": "pacotes/fr/modelo.bin.gz",
+     "baixar": 12641443,
+     "instalado": 17140961,
+     "sha256": "4f58e0661b0ee9b9047e888bb2f5f8816e985ace2cd9e125c0f843ab8e23070f",
+     "sha256_instalado": "185f76d24c2d400fe4ea0cb2487df77722641b97a3ef10633872e8a7fdf40e09",
+     "origem": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/translations-models/e8e44aae-f20c-48c7-89c8-dade397a5858.bin"
+    },
+    {
+     "arquivo": "pacotes/fr/vocabulario.spm.gz",
+     "baixar": 419478,
+     "instalado": 831382,
+     "sha256": "3a7dc703b2ce5fdf8cb3d92ba4e06c4379728f62ae3f16c101d3fd0707fc7dfe",
+     "sha256_instalado": "4c84b95b62c930f0791466d73eb996841eef474c96d0c2f0e6c6d80640f2005a",
+     "origem": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/translations-models/3096e2ad-89fe-4f9b-aac7-57f011bd4c49.spm"
+    }
+   ]
+  },
+  {
+   "codigo": "it",
+   "nome": "Italiano",
+   "versao": "1.0",
+   "baixar": 13625692,
+   "instalado": 17953680,
+   "arquivos": [
+    {
+     "arquivo": "pacotes/it/modelo.bin.gz",
+     "baixar": 13218807,
+     "instalado": 17140899,
+     "sha256": "02a1692feb78eb2fd380bddf8fc1e9e62b8521f3eb52c04dcf57ffd307009250",
+     "sha256_instalado": "7dfdf189146d9353fdea264b9e4c8ac36441c770dc4353a8380b64e589dc035b",
+     "origem": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/translations-models/1cf6a2f6-f430-4119-98d5-1ec0617beb0f.bin"
+    },
+    {
+     "arquivo": "pacotes/it/vocabulario.spm.gz",
+     "baixar": 406885,
+     "instalado": 812781,
+     "sha256": "5cc1b66a9015587f27e97d8ffc2896534c57acb1aa1efeb35c4a347fddb8ef68",
+     "sha256_instalado": "603f3349657c3deb9736a0c567452d102a5a03c377dfdf1d32c428608f2cff1b",
+     "origem": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/translations-models/fbc18b06-35c1-47fa-b2db-5b792366471b.spm"
+    }
+   ]
+  },
+  {
+   "codigo": "ru",
+   "nome": "Russo",
+   "versao": "1.1",
+   "baixar": 13030663,
+   "instalado": 18046308,
+   "arquivos": [
+    {
+     "arquivo": "pacotes/ru/modelo.bin.gz",
+     "baixar": 12614370,
+     "instalado": 17141051,
+     "sha256": "87720f27e6eff0394a488b04be1d0754150c0e7ff5c270d268a2aba662dd3af9",
+     "sha256_instalado": "b1d85c13cfbb05e1d326dd6f0fb5ef270a2011b547450260f96567a93f446c94",
+     "origem": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/translations-models/466ccac8-f8c7-4fee-81ee-477a1f817f1c.bin"
+    },
+    {
+     "arquivo": "pacotes/ru/vocabulario.spm.gz",
+     "baixar": 416293,
+     "instalado": 905257,
+     "sha256": "02d6d34adbd04fdee47b3a972ef5e03f8c34a64d3409cc2e0d492ab13dfcd4c8",
+     "sha256_instalado": "93bdc941b16e523695c319f74778bca9fd8b75a25ad75020cdc98aef74cdc0fc",
+     "origem": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/translations-models/40916383-0537-4869-992a-6606ee0cfb97.spm"
+    }
+   ]
+  },
+  {
+   "codigo": "ko",
+   "nome": "Coreano",
+   "versao": "2.1",
+   "baixar": 32846785,
+   "instalado": 45387850,
+   "arquivos": [
+    {
+     "arquivo": "pacotes/ko/modelo.bin.gz",
+     "baixar": 32146548,
+     "instalado": 43977787,
+     "sha256": "dd046a7e18e1f3d470d877c49da3a08cd4ba0348ce4f7f9b57f8637030525f13",
+     "sha256_instalado": "7cb30cbc0a86e242084756445268a2346136771c92b884d9b4ebb077f67d5507",
+     "origem": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/translations-models/bf6d1f85-351f-4934-934d-8a7b0d118270.bin"
+    },
+    {
+     "arquivo": "pacotes/ko/vocabulario.spm.gz",
+     "baixar": 700237,
+     "instalado": 1410063,
+     "sha256": "56015ef2d99b7bda974c835a4b98ee205105691eb34b47d4cc0c4cdaf913b54a",
+     "sha256_instalado": "1c72b740ab793cdc3a8f16913dd6b4e806c77421077dd2d85edeb7be38418598",
+     "origem": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/translations-models/409950da-3a7f-4a0a-bd3e-9f655d7150eb.spm"
+    }
+   ]
+  },
+  {
+   "codigo": "ja",
+   "nome": "Japonês",
+   "versao": "2.1",
+   "baixar": 33303863,
+   "instalado": 45421009,
+   "arquivos": [
+    {
+     "arquivo": "pacotes/ja/modelo.bin.gz",
+     "baixar": 32563859,
+     "instalado": 43977787,
+     "sha256": "23bbe184192dec3c2e1e2cf27e877e0488e08c98ab5bdd73334a63242ccf2ce1",
+     "sha256_instalado": "3a603e20bfe1be86071913f9e23ab5129075bc0a8490151020ac4821e4f17302",
+     "origem": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/translations-models/2b066368-11b5-4cee-92e8-e6156b334f80.bin"
+    },
+    {
+     "arquivo": "pacotes/ja/vocabulario.spm.gz",
+     "baixar": 740004,
+     "instalado": 1443222,
+     "sha256": "58772ad8a6287d5b3dcecdc5ed06cfd0df271a4b8e30c4035a1ba753aae10cf3",
+     "sha256_instalado": "5cb217758bae05877bb3f0c2f612e4e7c1e4cb03c10db11f4a47098d7ae62919",
+     "origem": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/translations-models/6f4898e3-ebaa-4a79-a1af-93a4f65b96fa.spm"
+    }
+   ]
+  },
+  {
+   "codigo": "zh",
+   "nome": "Chinês",
+   "versao": "2.1",
+   "baixar": 33442951,
+   "instalado": 45337484,
+   "arquivos": [
+    {
+     "arquivo": "pacotes/zh/modelo.bin.gz",
+     "baixar": 32711752,
+     "instalado": 43977787,
+     "sha256": "f1b3b809f1f218e870ead747dcd94019bd763c97b685787e540723b866bb029a",
+     "sha256_instalado": "5cd149601802fc8a18124a1c1306144dbbedc058630c4ddb2d53aa76fa9c7c06",
+     "origem": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/translations-models/715efbde-c974-4696-981a-83c0c5f82ad5.bin"
+    },
+    {
+     "arquivo": "pacotes/zh/vocabulario.spm.gz",
+     "baixar": 731199,
+     "instalado": 1359697,
+     "sha256": "18949f471babfd73217446194305b02efd83084447e204399ae3b86bc1a20e8a",
+     "sha256_instalado": "dff594318ab7d8b7b60b844ab98ebe6b932ae8045fab15235404c787715965b3",
+     "origem": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/translations-models/17ff5d42-6d4c-42f8-ad3c-b8042b5bafa7.spm"
+    }
+   ]
+  }
+ ]
+}
